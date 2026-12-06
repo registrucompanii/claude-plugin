@@ -24,6 +24,25 @@ works; what the tools return depends on its plan. See
 The connector on its own is also available in Claude's connector directory and
 at `https://api.registrucompanii.ro/public/mcp` for any MCP client.
 
+## Data about people: sources, legal basis, opt-out
+
+Some answers include personal data that appears in a business context: the
+names of a company's shareholders and administrators, and the business contact
+channels (phone, email, website) on file for an active company.
+
+- **Sources:** the Trade Register (ONRC open data on data.gov.ro), ANAF (the
+  phone a company declared at fiscal registration), the company's own website,
+  and public business listings such as Google Places.
+- **Legal basis:** legitimate interest, Article 6(1)(f) GDPR (checking
+  suppliers and customers, due diligence, business prospecting), under a
+  legitimate interest assessment with data minimisation. Contact details are
+  shown only for active companies.
+- **Opt out:** anyone listed can object or ask for removal at
+  https://registrucompanii.ro/support/data-rights or by email to
+  contact@registrucompanii.ro. Approved removals apply to the website and to
+  this server alike.
+- **Details:** https://registrucompanii.ro/legal/privacy
+
 ## Support
 
 support@registrucompanii.ro
