@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "registrucompanii": {
+      "type": "http",
+      "url": "https://api.registrucompanii.ro/public/mcp"
+    }
+  }
+}

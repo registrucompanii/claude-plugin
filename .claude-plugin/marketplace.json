@@ -1,0 +1,16 @@
+{
+  "name": "registru-companii",
+  "description": "Romanian company research with the Registru Companii connector.",
+  "owner": {
+    "name": "Registru Companii",
+    "email": "support@registrucompanii.ro",
+    "url": "https://registrucompanii.ro"
+  },
+  "plugins": [
+    {
+      "name": "registru-companii",
+      "source": "./plugins/registru-companii",
+      "description": "Supplier checks, due diligence, new-company prospecting and market overviews for Romanian companies, from official public registers."
+    }
+  ]
+}

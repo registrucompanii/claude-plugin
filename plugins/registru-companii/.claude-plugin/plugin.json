@@ -1,0 +1,24 @@
+{
+  "name": "registru-companii",
+  "displayName": "Registru Companii",
+  "version": "1.0.0",
+  "description": "Research Romanian companies from official public registers: supplier checks, due diligence reports, prospect lists of newly registered companies, and sector or county market overviews. Connects the hosted Registru Companii MCP server (OAuth sign-in, read-only).",
+  "author": {
+    "name": "Registru Companii",
+    "email": "support@registrucompanii.ro",
+    "url": "https://registrucompanii.ro"
+  },
+  "homepage": "https://registrucompanii.ro/ai",
+  "privacyPolicyUrl": "https://registrucompanii.ro/legal/privacy",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "romania",
+    "company data",
+    "due diligence",
+    "kyb",
+    "supplier check",
+    "onrc",
+    "anaf",
+    "b2b prospecting"
+  ]
+}
