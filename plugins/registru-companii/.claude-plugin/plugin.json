@@ -9,7 +9,9 @@
     "url": "https://registrucompanii.ro"
   },
   "homepage": "https://registrucompanii.ro/ai",
+  "repository": "https://github.com/registrucompanii/claude-plugin",
   "privacyPolicyUrl": "https://registrucompanii.ro/legal/privacy",
+  "termsOfServiceUrl": "https://registrucompanii.ro/legal/terms",
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "romania",
