@@ -90,7 +90,7 @@ In each run:
 - Judge the new ones as in step 4. Do not call `get_tender` unless the task
   text asks for requirements.
 - Answer with at most 5 tenders: title, buyer, value, deadline, why it fits,
-  link. If nothing new fits, say so in one sentence and stop. Leave out the
+  `page_url`. If nothing new fits, say so in one sentence and stop. Leave out the
   tables, dropped tenders and suggestions below.
 - End with the cost.
 
@@ -107,7 +107,7 @@ Answer in the user's language.
    which companies this buyer chose before.
 4. The ones you dropped, in one line, and why (for example "wrong trade" or
    "too large for the turnover").
-5. Each tender's `page_url`, so the user can open it on registrucompanii.ro.
+5. Each tender's `page_url`, so the user can open the tender's page.
 6. If the list was thin, what would widen it (other words, neighbouring
    counties, smaller purchases) and offer to run it.
 7. The cost line.
