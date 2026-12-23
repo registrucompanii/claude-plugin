@@ -2,8 +2,9 @@
 
 Research Romanian companies from official public registers inside Claude:
 check a supplier, write a due diligence report, build a prospect list of newly
-registered companies, or size up a sector or county. The plugin connects the
-hosted Registru Companii MCP server and adds four ready-made research skills.
+registered companies, size up a sector or county, or find open public
+tenders that fit a company. The plugin connects the hosted Registru Companii
+MCP server and adds five ready-made research skills.
 
 You need a Registru Companii account. What each question costs depends on your
 plan.
@@ -17,6 +18,7 @@ plan.
 | Skill `due-diligence` | A structured report: identity, red flags, financial trend, history, litigation, public contracts. |
 | Skill `new-company-prospects` | Companies newly registered in a county and activity (CAEN code), as a prospect table. |
 | Skill `market-overview` | Size of a sector or county: companies, turnover, profit, employees, largest players, new registrations, insolvencies. |
+| Skill `tender-opportunities` | Open public tenders that fit a company, judged against what it does, has sold and can carry, with the requirements quoted from each notice; also what buyers plan to buy next, and a short repeated check for new ones. |
 
 Every skill follows the server's spending rules: it asks you which company you
 mean when a name matches several, asks before running company tools for more
@@ -34,7 +36,8 @@ steps for each Claude app.
 - It runs no local code and has no hooks or scripts.
 - The skills are instructions for Claude. The only service they call is the
   Registru Companii connector, and only with what your question needs: company
-  names, CUIs, counties, CAEN codes, dates.
+  names, CUIs, counties, CAEN codes, dates, and for tenders the words or CPV
+  codes you give.
 - Sign-in uses your Registru Companii account. The access token is held by
   your Claude app, never in these files.
 - The plugin stores nothing. Registru Companii's privacy policy, linked from

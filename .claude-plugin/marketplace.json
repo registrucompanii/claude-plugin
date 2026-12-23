@@ -10,7 +10,7 @@
     {
       "name": "registru-companii",
       "source": "./plugins/registru-companii",
-      "description": "Supplier checks, due diligence, new-company prospecting and market overviews for Romanian companies, from official public registers."
+      "description": "Supplier checks, due diligence, new-company prospecting, market overviews and open public tenders for Romanian companies, from official public registers."
     }
   ]
 }

@@ -2,10 +2,10 @@
 
 A Claude plugin marketplace with one plugin,
 [`registru-companii`](plugins/registru-companii/README.md): the hosted
-[Registru Companii](https://registrucompanii.ro) MCP connector plus four
+[Registru Companii](https://registrucompanii.ro) MCP connector plus five
 research skills for Romanian companies (supplier check, due diligence,
-new-company prospects, market overview). The data comes from official public
-registers: trade register, tax and VAT status, annual financial statements,
+new-company prospects, market overview, tender opportunities). The data comes
+from official public registers: trade register, tax and VAT status, annual financial statements,
 Monitorul Oficial, insolvency notices, court cases and public procurement.
 
 ## Install
